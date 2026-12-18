@@ -1,13 +1,13 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Group the Solid.js packages, which have to be upgraded together (Solid 2 needs core, web and router at once). Works like the built-in monorepo groups: extend it before group:allNonMajor to get one PR for all minor/patch updates and a separate major-solid PR; without group:allNonMajor, minors and patches are grouped as solid too.",
+  "description": "Group the Solid.js packages, which have to be upgraded together (Solid 2 needs core, web and router at once). Works like the built-in monorepo groups: extend it before group:allNonMajor to get one PR for all minor/patch updates and a separate major-solid-js PR; without group:allNonMajor, minors and patches are grouped as solid.js too.",
   "packageRules": [
     {
       "description": "Solid.js core, official @solidjs packages, Vite plugin",
       "matchPackageNames": ["solid-js", "@solidjs/*", "vite-plugin-solid"],
       "matchUpdateTypes": ["digest", "patch", "minor", "major"],
-      "groupName": "solid",
-      "groupSlug": "solid"
+      "groupName": "solid.js",
+      "groupSlug": "solid-js"
     }
   ]
 }
