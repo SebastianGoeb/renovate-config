@@ -3,14 +3,8 @@
   "description": "Group the Solid.js packages, which have to be upgraded together (Solid 2 needs core, web and router at once). Extend this after group:allNonMajor so it also wins for minor and patch updates.",
   "packageRules": [
     {
-      "description": "Solid.js core, official packages, build tooling",
-      "matchPackageNames": [
-        "solid-js",
-        "@solidjs/*",
-        "babel-preset-solid",
-        "solid-refresh",
-        "vite-plugin-solid"
-      ],
+      "description": "Solid.js core, official @solidjs packages, Vite plugin",
+      "matchPackageNames": ["solid-js", "@solidjs/*", "vite-plugin-solid"],
       "matchUpdateTypes": ["major", "minor", "patch"],
       "groupName": "solid",
       "groupSlug": "solid"
