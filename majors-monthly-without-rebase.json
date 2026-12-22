@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Try major updates once a month, on the 1st (UTC), and don't rebase their PRs in between. A major that can't be merged yet, for example because a peer dependency range doesn't allow it, stays quiet until it is retried on the next 1st. To run one sooner, tick its checkbox in the Dependency Dashboard or the PR.",
+  "packageRules": [
+    {
+      "description": "Major updates only on the 1st; updateNotScheduled: false is what stops open PRs from being rebased outside the schedule",
+      "matchUpdateTypes": ["major"],
+      "schedule": ["* * 1 * *"],
+      "updateNotScheduled": false
+    }
+  ]
+}

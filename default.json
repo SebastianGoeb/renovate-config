@@ -2,9 +2,10 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended",
-    "github>sebastiangoeb/renovate-config:solid",
+    "github>sebastiangoeb/renovate-config:group-solid",
     "group:allNonMajor",
-    "schedule:weekly"
+    "schedule:weekly",
+    "github>sebastiangoeb/renovate-config:majors-monthly-without-rebase"
   ],
   "labels": ["dependencies"],
   "configMigration": true,
