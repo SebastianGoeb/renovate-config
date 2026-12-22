@@ -4,20 +4,13 @@
     "config:recommended",
     "github>sebastiangoeb/renovate-config:solid",
     "group:allNonMajor",
-    "schedule:weekly"
+    "schedule:weekly",
+    "github>sebastiangoeb/renovate-config:majors-monthly-without-rebase"
   ],
   "labels": ["dependencies"],
   "configMigration": true,
   "prHourlyLimit": 0,
   "prConcurrentLimit": 0,
   "automerge": true,
-  "lockFileMaintenance": { "enabled": true },
-  "packageRules": [
-    {
-      "description": "Try major updates once a month, on the 1st (UTC). A major that can't be merged yet, for example because a peer dependency range doesn't allow it, stays quiet in between and is retried on the next 1st. updateNotScheduled is what stops open PRs from being rebased outside the schedule. To run one sooner, tick its checkbox in the Dependency Dashboard or the PR.",
-      "matchUpdateTypes": ["major"],
-      "schedule": ["* * 1 * *"],
-      "updateNotScheduled": false
-    }
-  ]
+  "lockFileMaintenance": { "enabled": true }
 }
